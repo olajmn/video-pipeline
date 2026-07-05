@@ -41,7 +41,7 @@ sudo apt install ffmpeg
 ## Installation
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/video-pipeline.git
+git clone https://github.com/olajmn/video-pipeline.git
 cd video-pipeline
 pip install -r requirements.txt
 ```
@@ -67,12 +67,13 @@ You'll get a menu:
 
 ```
 output/
-  transcripts/   ← full transcript as .txt
-  segments/      ← transcript with timestamps as .json
-  frames/        ← screenshots every 10 seconds as .jpg
+  <video title>/
+    transcripts/   ← full transcript as .txt
+    segments/      ← transcript with timestamps as .json
+    frames/        ← screenshots every 10 seconds as .jpg
 ```
 
-You can optionally organize everything into a subfolder (e.g. "python course") — the program will ask.
+Each video gets its own folder, named after the video title.
 
 ## Notes
 
